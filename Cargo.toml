@@ -1,0 +1,17 @@
+[package]
+name = "durparse"
+version = "0.1.0"
+edition = "2021"
+authors = ["Tobias Vermeer"]
+description = "Parse human duration strings into seconds."
+license = "MIT"
+
+[lib]
+name = "durparse"
+path = "src/lib.rs"
+
+[[bin]]
+name = "durparse"
+path = "src/main.rs"
+
+[dependencies]
